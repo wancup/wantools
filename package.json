@@ -33,7 +33,7 @@
     "eslint-plugin-solid": "0.19.0",
     "oxlint": "1.94.0",
     "typescript": "7.0.2",
-    "vitest": "5.1.0"
+    "vitest": "5.1.1"
   },
   "packageManager": "pnpm@12.22.0",
   "gitmoji": {
