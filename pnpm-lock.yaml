@@ -185,8 +185,8 @@ importers:
         specifier: 1.170.43
         version: 1.170.43(solid-js@1.9.19)
       '@tanstack/solid-start':
-        specifier: 1.169.5
-        version: 1.169.5(rolldown@1.2.19)(solid-js@1.9.19)(vite-plugin-solid@2.11.17(solid-js@1.9.19)(vite@8.3.8(jiti@2.7.0)))(vite@8.3.8(jiti@2.7.0))
+        specifier: 1.169.7
+        version: 1.169.7(rolldown@1.2.19)(solid-js@1.9.19)(vite-plugin-solid@2.11.17(solid-js@1.9.19)(vite@8.3.8(jiti@2.7.0)))(vite@8.3.8(jiti@2.7.0))
       lucide-solid:
         specifier: 1.75.0
         version: 1.75.0(solid-js@1.9.19)
@@ -1064,8 +1064,8 @@ packages:
     peerDependencies:
       solid-js: ^1.0.0
 
-  '@tanstack/solid-start@1.169.5':
-    resolution: {integrity: sha512-YV84IVlE+ozrankKgeM+8iionwRJeStk7Rn+5J4szMvoIXk6TFxXM5KJ5c7JxXnZIDOpM/kEj6Vqk4T7w8BcTg==}
+  '@tanstack/solid-start@1.169.7':
+    resolution: {integrity: sha512-urPLi3k4ai4zX/Ntv4OrtHToP/Mr7ApHuaWJXyNBSlAgvVFrpPQkylKz9d7AtDaCITcHxb5sJE97MyR1xCHlYQ==}
     engines: {node: '>=22.12.0'}
     peerDependencies:
       '@rsbuild/core': ^2.0.5
@@ -1085,8 +1085,8 @@ packages:
     resolution: {integrity: sha512-QWfUZ3Yo923tdQn38LyKMU8rcTw69zc+T4dAvgTWV4O56SqFRsGfS0lSWIMhJRwXIx/bvdi7nTUBDdZtTHtpTQ==}
     engines: {node: '>=22.12.0'}
 
-  '@tanstack/start-plugin-core@1.171.56':
-    resolution: {integrity: sha512-xTzXpxfuBsJjBq4xLbQ0Go0/87SReVukjevkqNR3k/rgeKHfjt8nHJDMaQByS97ko+jmSoVY8+TXtRLaCYvI0A==}
+  '@tanstack/start-plugin-core@1.172.0':
+    resolution: {integrity: sha512-8VbVDauTOvlersYJcJe/wlIQ3LqPV1oQnWiGwMKilA2Z9r1sDhts+7SCIHBHqr9BjK0Z8w1+X0CKvCygNeD/5g==}
     engines: {node: '>=22.12.0'}
     peerDependencies:
       '@rsbuild/core': ^2.0.5
@@ -2590,13 +2590,13 @@ snapshots:
       '@tanstack/start-server-core': 1.169.45
       solid-js: 1.9.19
 
-  '@tanstack/solid-start@1.169.5(rolldown@1.2.19)(solid-js@1.9.19)(vite-plugin-solid@2.11.17(solid-js@1.9.19)(vite@8.3.8(jiti@2.7.0)))(vite@8.3.8(jiti@2.7.0))':
+  '@tanstack/solid-start@1.169.7(rolldown@1.2.19)(solid-js@1.9.19)(vite-plugin-solid@2.11.17(solid-js@1.9.19)(vite@8.3.8(jiti@2.7.0)))(vite@8.3.8(jiti@2.7.0))':
     dependencies:
       '@tanstack/solid-router': 1.170.43(solid-js@1.9.19)
       '@tanstack/solid-start-client': 1.168.42(solid-js@1.9.19)
       '@tanstack/solid-start-server': 1.167.50(solid-js@1.9.19)
       '@tanstack/start-client-core': 1.170.39
-      '@tanstack/start-plugin-core': 1.171.56(rolldown@1.2.19)(vite-plugin-solid@2.11.17(solid-js@1.9.19)(vite@8.3.8(jiti@2.7.0)))(vite@8.3.8(jiti@2.7.0))
+      '@tanstack/start-plugin-core': 1.172.0(rolldown@1.2.19)(vite-plugin-solid@2.11.17(solid-js@1.9.19)(vite@8.3.8(jiti@2.7.0)))(vite@8.3.8(jiti@2.7.0))
       '@tanstack/start-server-core': 1.169.45
       pathe: 2.0.3
       solid-js: 1.9.19
@@ -2624,7 +2624,7 @@ snapshots:
 
   '@tanstack/start-fn-stubs@1.162.0': {}
 
-  '@tanstack/start-plugin-core@1.171.56(rolldown@1.2.19)(vite-plugin-solid@2.11.17(solid-js@1.9.19)(vite@8.3.8(jiti@2.7.0)))(vite@8.3.8(jiti@2.7.0))':
+  '@tanstack/start-plugin-core@1.172.0(rolldown@1.2.19)(vite-plugin-solid@2.11.17(solid-js@1.9.19)(vite@8.3.8(jiti@2.7.0)))(vite@8.3.8(jiti@2.7.0))':
     dependencies:
       '@babel/code-frame': 7.29.7
       '@babel/core': 7.29.13
