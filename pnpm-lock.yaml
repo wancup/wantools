@@ -188,8 +188,8 @@ importers:
         specifier: 1.169.7
         version: 1.169.7(rolldown@1.2.19)(solid-js@1.9.20)(vite-plugin-solid@2.11.17(solid-js@1.9.20)(vite@8.3.8(jiti@2.7.0)))(vite@8.3.8(jiti@2.7.0))
       lucide-solid:
-        specifier: 1.76.0
-        version: 1.76.0(solid-js@1.9.20)
+        specifier: 1.77.0
+        version: 1.77.0(solid-js@1.9.20)
       solid-js:
         specifier: 1.9.20
         version: 1.9.20
@@ -1583,8 +1583,8 @@ packages:
   lru-cache@5.1.1:
     resolution: {integrity: sha512-KpNARQA3Iwv+jTA0utUVVbrh+Jlrr1Fv0e56GGzAFOXN7dk/FviaDW8LHmK52DlcH4WP2n6gI8vN1aesBFgo9w==}
 
-  lucide-solid@1.76.0:
-    resolution: {integrity: sha512-ORO3IZ9wnIsS7mDFCns58MIq7l3TaS2CFu/kgWZ1qncOu/D1tosH2wn/L/vk0HP/k7bQ/SoeY9nG6FwRqGIUpA==}
+  lucide-solid@1.77.0:
+    resolution: {integrity: sha512-VHbTICLAwYdSbhlLJp1mEfOS1gjWL8MEXyGbqgh4oFd/si6RTBCM4B8B8D3T5ag2fDUJtUr2xEVJq4zdFSt0og==}
     peerDependencies:
       solid-js: ^1.4.7
 
@@ -3038,7 +3038,7 @@ snapshots:
     dependencies:
       yallist: 3.1.1
 
-  lucide-solid@1.76.0(solid-js@1.9.20):
+  lucide-solid@1.77.0(solid-js@1.9.20):
     dependencies:
       solid-js: 1.9.20
 
