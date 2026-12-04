@@ -19,7 +19,7 @@
     "@hebium-ui/solid": "0.1.0-alpha.4",
     "@tanstack/solid-router": "1.170.43",
     "@tanstack/solid-start": "1.169.7",
-    "lucide-solid": "1.76.0",
+    "lucide-solid": "1.77.0",
     "solid-js": "1.9.20",
     "ts-pattern": "5.9.2",
     "uqr": "0.1.3",
