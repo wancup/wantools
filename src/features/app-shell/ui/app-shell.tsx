@@ -35,7 +35,7 @@ export function AppShell(props: ParentProps): JSX.Element {
           ref={(element) => {
             drawer = element;
           }}
-          placement="inline-start"
+          placement="start"
           aria-label="Navigation menu"
           classes={{ root: css({ md: { display: "none" } }) }}
         >
