@@ -176,11 +176,11 @@ importers:
   .:
     dependencies:
       '@hebium-ui/core':
-        specifier: 0.1.0-alpha.4
-        version: 0.1.0-alpha.4
+        specifier: 0.1.0-alpha.5
+        version: 0.1.0-alpha.5
       '@hebium-ui/solid':
-        specifier: 0.1.0-alpha.4
-        version: 0.1.0-alpha.4(@hebium-ui/core@0.1.0-alpha.4)(solid-js@1.9.20)
+        specifier: 0.1.0-alpha.5
+        version: 0.1.0-alpha.5(@hebium-ui/core@0.1.0-alpha.5)(solid-js@1.9.20)
       '@tanstack/solid-router':
         specifier: 1.170.43
         version: 1.170.43(solid-js@1.9.20)
@@ -434,13 +434,13 @@ packages:
   '@emnapi/wasi-threads@2.2.0':
     resolution: {integrity: sha512-JP7OYH38Q7+pyTAe14raZHLQIK7BDKbdwji+Xi3pcd/6QkJYQH3SX4wu6EplGrGJWRepoNzedfm0G3B9Z4e9Rw==}
 
-  '@hebium-ui/core@0.1.0-alpha.4':
-    resolution: {integrity: sha512-gL7sdV+Guw34sWm+Fc43pdgvmuUzS1VcUXizCakRC47T0Nekxeyr7XGkKkZneqClv23REwzPeEqvGqAsJFZv4w==}
+  '@hebium-ui/core@0.1.0-alpha.5':
+    resolution: {integrity: sha512-jJG/YnqCbr0Yu4ZXji/TbkvPJW3QNpZw5j1XLpM7ANDIxk2RsNAJ43unlApEQgd5GyK9RNkPUhGhCdxF0YLfYw==}
 
-  '@hebium-ui/solid@0.1.0-alpha.4':
-    resolution: {integrity: sha512-94xJzpcepWT9Bh+n0DbpnKtHilrTRyzN+9k1soXu+rq4/z3NeOamtJlShP3D+C8mFCWaO8Oq7WbnwWIFO/6MNw==}
+  '@hebium-ui/solid@0.1.0-alpha.5':
+    resolution: {integrity: sha512-f2GknyQlbg/h7dCEQvMNi3zb3GcyzEfPIw+LdOzpnVLnLo0qeRCyuipUVjghKKFmXKEdQUCJak1YoW6vAkQcfA==}
     peerDependencies:
-      '@hebium-ui/core': 0.1.0-alpha.4
+      '@hebium-ui/core': 0.1.0-alpha.5
       solid-js: ^1.0.0
 
   '@jridgewell/gen-mapping@0.3.13':
@@ -2127,11 +2127,11 @@ snapshots:
     dependencies:
       tslib: 2.9.1
 
-  '@hebium-ui/core@0.1.0-alpha.4': {}
+  '@hebium-ui/core@0.1.0-alpha.5': {}
 
-  '@hebium-ui/solid@0.1.0-alpha.4(@hebium-ui/core@0.1.0-alpha.4)(solid-js@1.9.20)':
+  '@hebium-ui/solid@0.1.0-alpha.5(@hebium-ui/core@0.1.0-alpha.5)(solid-js@1.9.20)':
     dependencies:
-      '@hebium-ui/core': 0.1.0-alpha.4
+      '@hebium-ui/core': 0.1.0-alpha.5
       solid-js: 1.9.20
 
   '@jridgewell/gen-mapping@0.3.13':

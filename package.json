@@ -15,8 +15,8 @@
     "test": "vitest"
   },
   "dependencies": {
-    "@hebium-ui/core": "0.1.0-alpha.4",
-    "@hebium-ui/solid": "0.1.0-alpha.4",
+    "@hebium-ui/core": "0.1.0-alpha.5",
+    "@hebium-ui/solid": "0.1.0-alpha.5",
     "@tanstack/solid-router": "1.170.43",
     "@tanstack/solid-start": "1.169.7",
     "lucide-solid": "1.77.0",
