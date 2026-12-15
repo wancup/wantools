@@ -29,7 +29,7 @@
   },
   "devDependencies": {
     "@pandacss/dev": "2.6.0",
-    "dprint": "0.65.0",
+    "dprint": "0.66.0",
     "eslint-plugin-solid": "0.20.1",
     "oxlint": "1.96.0",
     "typescript": "7.0.2",
