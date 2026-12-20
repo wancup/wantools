@@ -17,8 +17,8 @@
   "dependencies": {
     "@hebium-ui/core": "0.1.0-alpha.5",
     "@hebium-ui/solid": "0.1.0-alpha.5",
-    "@tanstack/solid-router": "1.170.43",
-    "@tanstack/solid-start": "1.170.0",
+    "@tanstack/solid-router": "1.170.44",
+    "@tanstack/solid-start": "1.170.1",
     "lucide-solid": "1.88.0",
     "solid-js": "1.9.20",
     "ts-pattern": "5.9.2",
