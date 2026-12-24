@@ -28,7 +28,7 @@
     "vite-plugin-solid": "2.11.17"
   },
   "devDependencies": {
-    "@pandacss/dev": "2.6.0",
+    "@pandacss/dev": "2.7.0",
     "dprint": "0.66.3",
     "eslint-plugin-solid": "0.20.1",
     "oxlint": "1.97.0",
