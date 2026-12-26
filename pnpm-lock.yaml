@@ -190,19 +190,19 @@ importers:
         version: 0.1.0-alpha.5
       '@hebium-ui/solid':
         specifier: 0.1.0-alpha.5
-        version: 0.1.0-alpha.5(@hebium-ui/core@0.1.0-alpha.5)(solid-js@1.9.20)
+        version: 0.1.0-alpha.5(@hebium-ui/core@0.1.0-alpha.5)(solid-js@1.9.21)
       '@tanstack/solid-router':
         specifier: 1.170.44
-        version: 1.170.44(solid-js@1.9.20)
+        version: 1.170.44(solid-js@1.9.21)
       '@tanstack/solid-start':
         specifier: 1.170.1
-        version: 1.170.1(rolldown@1.4.0)(solid-js@1.9.20)(vite-plugin-solid@2.11.17(solid-js@1.9.20)(vite@8.4.2(jiti@2.7.0)))(vite@8.4.2(jiti@2.7.0))
+        version: 1.170.1(rolldown@1.4.0)(solid-js@1.9.21)(vite-plugin-solid@2.11.17(solid-js@1.9.21)(vite@8.4.2(jiti@2.7.0)))(vite@8.4.2(jiti@2.7.0))
       lucide-solid:
         specifier: 1.91.0
-        version: 1.91.0(solid-js@1.9.20)
+        version: 1.91.0(solid-js@1.9.21)
       solid-js:
-        specifier: 1.9.20
-        version: 1.9.20
+        specifier: 1.9.21
+        version: 1.9.21
       ts-pattern:
         specifier: 5.9.2
         version: 5.9.2
@@ -217,7 +217,7 @@ importers:
         version: 8.4.2(jiti@2.7.0)
       vite-plugin-solid:
         specifier: 2.11.17
-        version: 2.11.17(solid-js@1.9.20)(vite@8.4.2(jiti@2.7.0))
+        version: 2.11.17(solid-js@1.9.21)(vite@8.4.2(jiti@2.7.0))
     devDependencies:
       '@pandacss/dev':
         specifier: 2.7.0
@@ -1703,8 +1703,8 @@ packages:
   sisteransi@1.0.5:
     resolution: {integrity: sha512-bLGGlR1QxBcynn2d5YmDX4MGjlZvy2MRBDRNHLJ8VI6l6+9FUiyTFNJ0IveOSP0bcXgVDPRcfGqA0pjaqUpfVg==}
 
-  solid-js@1.9.20:
-    resolution: {integrity: sha512-7zEbPxRU5/hHX8O/rYtQ34p/wq44w09gv0u4+myOW5Ode8unKhoG5FbcGlqRXKqqDuDW9yOJ1OXoHgUUl/1f3Q==}
+  solid-js@1.9.21:
+    resolution: {integrity: sha512-KN9H1aPHJHJG3si1y1PUJVohSellzJ2U2ls7HyfaRgYhBuVcXt7djyrLrEShDERfF1V0KfRvNa/QoMowawQbVQ==}
 
   solid-refresh@0.6.3:
     resolution: {integrity: sha512-F3aPsX6hVw9ttm5LYlth8Q15x6MlI/J3Dn+o3EQyRTtTxidepSTwAYdozt01/YA+7ObcciagGEyXIopGZzQtbA==}
@@ -2139,10 +2139,10 @@ snapshots:
 
   '@hebium-ui/core@0.1.0-alpha.5': {}
 
-  '@hebium-ui/solid@0.1.0-alpha.5(@hebium-ui/core@0.1.0-alpha.5)(solid-js@1.9.20)':
+  '@hebium-ui/solid@0.1.0-alpha.5(@hebium-ui/core@0.1.0-alpha.5)(solid-js@1.9.21)':
     dependencies:
       '@hebium-ui/core': 0.1.0-alpha.5
-      solid-js: 1.9.20
+      solid-js: 1.9.21
 
   '@jridgewell/gen-mapping@0.3.13':
     dependencies:
@@ -2500,18 +2500,18 @@ snapshots:
 
   '@rolldown/pluginutils@1.1.1': {}
 
-  '@solid-primitives/refs@1.1.6(solid-js@1.9.20)':
+  '@solid-primitives/refs@1.1.6(solid-js@1.9.21)':
     dependencies:
-      '@solid-primitives/utils': 6.4.3(solid-js@1.9.20)
-      solid-js: 1.9.20
+      '@solid-primitives/utils': 6.4.3(solid-js@1.9.21)
+      solid-js: 1.9.21
 
-  '@solid-primitives/utils@6.4.3(solid-js@1.9.20)':
+  '@solid-primitives/utils@6.4.3(solid-js@1.9.21)':
     dependencies:
-      solid-js: 1.9.20
+      solid-js: 1.9.21
 
-  '@solidjs/meta@0.29.8(solid-js@1.9.20)':
+  '@solidjs/meta@0.29.8(solid-js@1.9.21)':
     dependencies:
-      solid-js: 1.9.20
+      solid-js: 1.9.21
 
   '@tanstack/history@1.162.5': {}
 
@@ -2535,7 +2535,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@tanstack/router-plugin@1.170.1(rolldown@1.4.0)(vite-plugin-solid@2.11.17(solid-js@1.9.20)(vite@8.4.2(jiti@2.7.0)))(vite@8.4.2(jiti@2.7.0))':
+  '@tanstack/router-plugin@1.170.1(rolldown@1.4.0)(vite-plugin-solid@2.11.17(solid-js@1.9.21)(vite@8.4.2(jiti@2.7.0)))(vite@8.4.2(jiti@2.7.0))':
     dependencies:
       '@babel/core': 7.29.17
       '@babel/template': 7.29.17
@@ -2548,7 +2548,7 @@ snapshots:
       zod: 4.6.7
     optionalDependencies:
       vite: 8.4.2(jiti@2.7.0)
-      vite-plugin-solid: 2.11.17(solid-js@1.9.20)(vite@8.4.2(jiti@2.7.0))
+      vite-plugin-solid: 2.11.17(solid-js@1.9.21)(vite@8.4.2(jiti@2.7.0))
     transitivePeerDependencies:
       - '@farmfe/core'
       - '@rspack/core'
@@ -2572,39 +2572,39 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@tanstack/solid-router@1.170.44(solid-js@1.9.20)':
+  '@tanstack/solid-router@1.170.44(solid-js@1.9.21)':
     dependencies:
-      '@solid-primitives/refs': 1.1.6(solid-js@1.9.20)
-      '@solidjs/meta': 0.29.8(solid-js@1.9.20)
+      '@solid-primitives/refs': 1.1.6(solid-js@1.9.21)
+      '@solidjs/meta': 0.29.8(solid-js@1.9.21)
       '@tanstack/history': 1.162.5
       '@tanstack/router-core': 1.172.0
       isbot: 5.2.5
-      solid-js: 1.9.20
+      solid-js: 1.9.21
 
-  '@tanstack/solid-start-client@1.168.43(solid-js@1.9.20)':
+  '@tanstack/solid-start-client@1.168.43(solid-js@1.9.21)':
     dependencies:
       '@tanstack/router-core': 1.172.0
-      '@tanstack/solid-router': 1.170.44(solid-js@1.9.20)
+      '@tanstack/solid-router': 1.170.44(solid-js@1.9.21)
       '@tanstack/start-client-core': 1.170.40
-      solid-js: 1.9.20
+      solid-js: 1.9.21
 
-  '@tanstack/solid-start-server@1.167.51(solid-js@1.9.20)':
+  '@tanstack/solid-start-server@1.167.51(solid-js@1.9.21)':
     dependencies:
       '@tanstack/router-core': 1.172.0
-      '@tanstack/solid-router': 1.170.44(solid-js@1.9.20)
+      '@tanstack/solid-router': 1.170.44(solid-js@1.9.21)
       '@tanstack/start-server-core': 1.169.46
-      solid-js: 1.9.20
+      solid-js: 1.9.21
 
-  '@tanstack/solid-start@1.170.1(rolldown@1.4.0)(solid-js@1.9.20)(vite-plugin-solid@2.11.17(solid-js@1.9.20)(vite@8.4.2(jiti@2.7.0)))(vite@8.4.2(jiti@2.7.0))':
+  '@tanstack/solid-start@1.170.1(rolldown@1.4.0)(solid-js@1.9.21)(vite-plugin-solid@2.11.17(solid-js@1.9.21)(vite@8.4.2(jiti@2.7.0)))(vite@8.4.2(jiti@2.7.0))':
     dependencies:
-      '@tanstack/solid-router': 1.170.44(solid-js@1.9.20)
-      '@tanstack/solid-start-client': 1.168.43(solid-js@1.9.20)
-      '@tanstack/solid-start-server': 1.167.51(solid-js@1.9.20)
+      '@tanstack/solid-router': 1.170.44(solid-js@1.9.21)
+      '@tanstack/solid-start-client': 1.168.43(solid-js@1.9.21)
+      '@tanstack/solid-start-server': 1.167.51(solid-js@1.9.21)
       '@tanstack/start-client-core': 1.170.40
-      '@tanstack/start-plugin-core': 1.173.1(rolldown@1.4.0)(vite-plugin-solid@2.11.17(solid-js@1.9.20)(vite@8.4.2(jiti@2.7.0)))(vite@8.4.2(jiti@2.7.0))
+      '@tanstack/start-plugin-core': 1.173.1(rolldown@1.4.0)(vite-plugin-solid@2.11.17(solid-js@1.9.21)(vite@8.4.2(jiti@2.7.0)))(vite@8.4.2(jiti@2.7.0))
       '@tanstack/start-server-core': 1.169.46
       pathe: 2.0.3
-      solid-js: 1.9.20
+      solid-js: 1.9.21
     optionalDependencies:
       vite: 8.4.2(jiti@2.7.0)
     transitivePeerDependencies:
@@ -2629,7 +2629,7 @@ snapshots:
 
   '@tanstack/start-fn-stubs@1.162.0': {}
 
-  '@tanstack/start-plugin-core@1.173.1(rolldown@1.4.0)(vite-plugin-solid@2.11.17(solid-js@1.9.20)(vite@8.4.2(jiti@2.7.0)))(vite@8.4.2(jiti@2.7.0))':
+  '@tanstack/start-plugin-core@1.173.1(rolldown@1.4.0)(vite-plugin-solid@2.11.17(solid-js@1.9.21)(vite@8.4.2(jiti@2.7.0)))(vite@8.4.2(jiti@2.7.0))':
     dependencies:
       '@babel/code-frame': 7.29.7
       '@babel/core': 7.29.17
@@ -2637,7 +2637,7 @@ snapshots:
       '@jridgewell/remapping': 2.3.5
       '@tanstack/router-core': 1.172.0
       '@tanstack/router-generator': 1.169.1
-      '@tanstack/router-plugin': 1.170.1(rolldown@1.4.0)(vite-plugin-solid@2.11.17(solid-js@1.9.20)(vite@8.4.2(jiti@2.7.0)))(vite@8.4.2(jiti@2.7.0))
+      '@tanstack/router-plugin': 1.170.1(rolldown@1.4.0)(vite-plugin-solid@2.11.17(solid-js@1.9.21)(vite@8.4.2(jiti@2.7.0)))(vite@8.4.2(jiti@2.7.0))
       '@tanstack/router-utils': 1.163.0
       '@tanstack/start-server-core': 1.169.46
       exsolve: 1.2.0
@@ -2814,12 +2814,12 @@ snapshots:
       html-entities: 2.3.3
       parse5: 7.3.0
 
-  babel-preset-solid@1.9.19(@babel/core@7.29.17)(solid-js@1.9.20):
+  babel-preset-solid@1.9.19(@babel/core@7.29.17)(solid-js@1.9.21):
     dependencies:
       '@babel/core': 7.29.17
       babel-plugin-jsx-dom-expressions: 0.40.14(@babel/core@7.29.17)
     optionalDependencies:
-      solid-js: 1.9.20
+      solid-js: 1.9.21
 
   baseline-browser-mapping@2.11.42: {}
 
@@ -3030,9 +3030,9 @@ snapshots:
     dependencies:
       yallist: 3.1.1
 
-  lucide-solid@1.91.0(solid-js@1.9.20):
+  lucide-solid@1.91.0(solid-js@1.9.21):
     dependencies:
-      solid-js: 1.9.20
+      solid-js: 1.9.21
 
   magic-string@0.30.21:
     dependencies:
@@ -3164,18 +3164,18 @@ snapshots:
 
   sisteransi@1.0.5: {}
 
-  solid-js@1.9.20:
+  solid-js@1.9.21:
     dependencies:
       csstype: 3.2.4
       seroval: 1.6.12
       seroval-plugins: 1.6.12(seroval@1.6.12)
 
-  solid-refresh@0.6.3(solid-js@1.9.20):
+  solid-refresh@0.6.3(solid-js@1.9.21):
     dependencies:
       '@babel/generator': 7.29.17
       '@babel/helper-module-imports': 7.29.17
       '@babel/types': 7.29.17
-      solid-js: 1.9.20
+      solid-js: 1.9.21
     transitivePeerDependencies:
       - supports-color
 
@@ -3261,14 +3261,14 @@ snapshots:
 
   validate-html-nesting@1.2.4: {}
 
-  vite-plugin-solid@2.11.17(solid-js@1.9.20)(vite@8.4.2(jiti@2.7.0)):
+  vite-plugin-solid@2.11.17(solid-js@1.9.21)(vite@8.4.2(jiti@2.7.0)):
     dependencies:
       '@babel/core': 7.29.17
       '@types/babel__core': 7.20.5
-      babel-preset-solid: 1.9.19(@babel/core@7.29.17)(solid-js@1.9.20)
+      babel-preset-solid: 1.9.19(@babel/core@7.29.17)(solid-js@1.9.21)
       merge-anything: 5.1.7
-      solid-js: 1.9.20
-      solid-refresh: 0.6.3(solid-js@1.9.20)
+      solid-js: 1.9.21
+      solid-refresh: 0.6.3(solid-js@1.9.21)
       vite: 8.4.2(jiti@2.7.0)
       vitefu: 1.1.4(vite@8.4.2(jiti@2.7.0))
     transitivePeerDependencies:
