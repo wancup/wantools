@@ -196,7 +196,7 @@ importers:
         version: 1.170.44(solid-js@1.9.21)
       '@tanstack/solid-start':
         specifier: 1.170.1
-        version: 1.170.1(rolldown@1.4.0)(solid-js@1.9.21)(vite-plugin-solid@2.11.17(solid-js@1.9.21)(vite@8.4.2(jiti@2.7.0)))(vite@8.4.2(jiti@2.7.0))
+        version: 1.170.1(rolldown@1.4.0)(solid-js@1.9.21)(vite-plugin-solid@2.11.17(solid-js@1.9.21)(vite@8.4.3(jiti@2.7.0)))(vite@8.4.3(jiti@2.7.0))
       lucide-solid:
         specifier: 1.91.0
         version: 1.91.0(solid-js@1.9.21)
@@ -213,15 +213,15 @@ importers:
         specifier: 14.0.3
         version: 14.0.3
       vite:
-        specifier: 8.4.2
-        version: 8.4.2(jiti@2.7.0)
+        specifier: 8.4.3
+        version: 8.4.3(jiti@2.7.0)
       vite-plugin-solid:
         specifier: 2.11.17
-        version: 2.11.17(solid-js@1.9.21)(vite@8.4.2(jiti@2.7.0))
+        version: 2.11.17(solid-js@1.9.21)(vite@8.4.3(jiti@2.7.0))
     devDependencies:
       '@pandacss/dev':
         specifier: 2.7.0
-        version: 2.7.0(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@2.0.0-beta.2)(postcss@8.5.34)
+        version: 2.7.0(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@2.0.0-beta.2)(postcss@8.5.35)
       dprint:
         specifier: 0.67.1
         version: 0.67.1
@@ -236,7 +236,7 @@ importers:
         version: 7.0.2
       vitest:
         specifier: 5.1.2
-        version: 5.1.2(vite@8.4.2(jiti@2.7.0))
+        version: 5.1.2(vite@8.4.3(jiti@2.7.0))
 
 packages:
 
@@ -1645,8 +1645,8 @@ packages:
     resolution: {integrity: sha512-qcJu88Q2IWqJsDD529JKMdwGm/dvInW4HvQnRwiH9JtihJvzGOscDtHE3x1pBKeUOTysQ8kVmLnJ2kJu7yhcGA==}
     engines: {node: '>=12'}
 
-  postcss@8.5.34:
-    resolution: {integrity: sha512-P1Qzj0XXZjMda74C7qiVnBG90UKNbyNUAOeQRBW8X63RsIMV57gevRqjnkELdwtZ/S2/uQFksJhmwuN8xShLPw==}
+  postcss@8.5.35:
+    resolution: {integrity: sha512-BcO2AITrmcLMT9E6ePMePF2b8zIO3bDQrwcojnCZFncJ0V5cdITS09TOST7mj1wm/lCCMPmwkYUX3kY5zdLifA==}
     engines: {node: ^10 || ^12 || >=14}
 
   prettier@3.10.2:
@@ -1821,8 +1821,8 @@ packages:
       '@testing-library/jest-dom':
         optional: true
 
-  vite@8.4.2:
-    resolution: {integrity: sha512-d4dCHvfwICKgIMhjM/z7jeDck0b8i/Wx+gXXKNPeJ/kWiwssd8b0euHVSV1AXPJfnT/WcTIaxsueWBemexUpzw==}
+  vite@8.4.3:
+    resolution: {integrity: sha512-mnTcDbQ162pSk9n/6RODI/jK0pz5CbqL23sIqwq6QUB3yseRLQZQX0lzrKP73vccwiE0aKCcI/WDQVX2dlp2Yg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
@@ -2311,24 +2311,24 @@ snapshots:
       microdiff: 1.5.0
       rolldown: 1.2.7
 
-  '@pandacss/dev@2.7.0(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@2.0.0-beta.2)(postcss@8.5.34)':
+  '@pandacss/dev@2.7.0(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@2.0.0-beta.2)(postcss@8.5.35)':
     dependencies:
       '@pandacss/cli': 2.7.0(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@2.0.0-beta.2)
       '@pandacss/compiler': 2.7.0(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@2.0.0-beta.2)
       '@pandacss/config': 2.7.0
-      '@pandacss/postcss': 2.7.0(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@2.0.0-beta.2)(postcss@8.5.34)
+      '@pandacss/postcss': 2.7.0(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@2.0.0-beta.2)(postcss@8.5.35)
       '@pandacss/types': 2.7.0
     optionalDependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
     transitivePeerDependencies:
       - '@emnapi/core'
       - '@emnapi/runtime'
 
-  '@pandacss/postcss@2.7.0(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@2.0.0-beta.2)(postcss@8.5.34)':
+  '@pandacss/postcss@2.7.0(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@2.0.0-beta.2)(postcss@8.5.35)':
     dependencies:
       '@pandacss/compiler': 2.7.0(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@2.0.0-beta.2)
       '@pandacss/compiler-shared': 2.7.0
-      postcss: 8.5.34
+      postcss: 8.5.35
     transitivePeerDependencies:
       - '@emnapi/core'
       - '@emnapi/runtime'
@@ -2527,7 +2527,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@tanstack/router-plugin@1.170.1(rolldown@1.4.0)(vite-plugin-solid@2.11.17(solid-js@1.9.21)(vite@8.4.2(jiti@2.7.0)))(vite@8.4.2(jiti@2.7.0))':
+  '@tanstack/router-plugin@1.170.1(rolldown@1.4.0)(vite-plugin-solid@2.11.17(solid-js@1.9.21)(vite@8.4.3(jiti@2.7.0)))(vite@8.4.3(jiti@2.7.0))':
     dependencies:
       '@babel/core': 7.29.17
       '@babel/template': 7.29.17
@@ -2536,11 +2536,11 @@ snapshots:
       '@tanstack/router-generator': 1.169.1
       '@tanstack/router-utils': 1.163.0
       chokidar: 5.0.0
-      unplugin: 3.7.0(rolldown@1.4.0)(vite@8.4.2(jiti@2.7.0))
+      unplugin: 3.7.0(rolldown@1.4.0)(vite@8.4.3(jiti@2.7.0))
       zod: 4.6.7
     optionalDependencies:
-      vite: 8.4.2(jiti@2.7.0)
-      vite-plugin-solid: 2.11.17(solid-js@1.9.21)(vite@8.4.2(jiti@2.7.0))
+      vite: 8.4.3(jiti@2.7.0)
+      vite-plugin-solid: 2.11.17(solid-js@1.9.21)(vite@8.4.3(jiti@2.7.0))
     transitivePeerDependencies:
       - '@farmfe/core'
       - '@rspack/core'
@@ -2587,18 +2587,18 @@ snapshots:
       '@tanstack/start-server-core': 1.169.46
       solid-js: 1.9.21
 
-  '@tanstack/solid-start@1.170.1(rolldown@1.4.0)(solid-js@1.9.21)(vite-plugin-solid@2.11.17(solid-js@1.9.21)(vite@8.4.2(jiti@2.7.0)))(vite@8.4.2(jiti@2.7.0))':
+  '@tanstack/solid-start@1.170.1(rolldown@1.4.0)(solid-js@1.9.21)(vite-plugin-solid@2.11.17(solid-js@1.9.21)(vite@8.4.3(jiti@2.7.0)))(vite@8.4.3(jiti@2.7.0))':
     dependencies:
       '@tanstack/solid-router': 1.170.44(solid-js@1.9.21)
       '@tanstack/solid-start-client': 1.168.43(solid-js@1.9.21)
       '@tanstack/solid-start-server': 1.167.51(solid-js@1.9.21)
       '@tanstack/start-client-core': 1.170.40
-      '@tanstack/start-plugin-core': 1.173.1(rolldown@1.4.0)(vite-plugin-solid@2.11.17(solid-js@1.9.21)(vite@8.4.2(jiti@2.7.0)))(vite@8.4.2(jiti@2.7.0))
+      '@tanstack/start-plugin-core': 1.173.1(rolldown@1.4.0)(vite-plugin-solid@2.11.17(solid-js@1.9.21)(vite@8.4.3(jiti@2.7.0)))(vite@8.4.3(jiti@2.7.0))
       '@tanstack/start-server-core': 1.169.46
       pathe: 2.0.3
       solid-js: 1.9.21
     optionalDependencies:
-      vite: 8.4.2(jiti@2.7.0)
+      vite: 8.4.3(jiti@2.7.0)
     transitivePeerDependencies:
       - '@farmfe/core'
       - '@rspack/core'
@@ -2621,7 +2621,7 @@ snapshots:
 
   '@tanstack/start-fn-stubs@1.162.0': {}
 
-  '@tanstack/start-plugin-core@1.173.1(rolldown@1.4.0)(vite-plugin-solid@2.11.17(solid-js@1.9.21)(vite@8.4.2(jiti@2.7.0)))(vite@8.4.2(jiti@2.7.0))':
+  '@tanstack/start-plugin-core@1.173.1(rolldown@1.4.0)(vite-plugin-solid@2.11.17(solid-js@1.9.21)(vite@8.4.3(jiti@2.7.0)))(vite@8.4.3(jiti@2.7.0))':
     dependencies:
       '@babel/code-frame': 7.29.7
       '@babel/core': 7.29.17
@@ -2629,7 +2629,7 @@ snapshots:
       '@jridgewell/remapping': 2.3.5
       '@tanstack/router-core': 1.172.0
       '@tanstack/router-generator': 1.169.1
-      '@tanstack/router-plugin': 1.170.1(rolldown@1.4.0)(vite-plugin-solid@2.11.17(solid-js@1.9.21)(vite@8.4.2(jiti@2.7.0)))(vite@8.4.2(jiti@2.7.0))
+      '@tanstack/router-plugin': 1.170.1(rolldown@1.4.0)(vite-plugin-solid@2.11.17(solid-js@1.9.21)(vite@8.4.3(jiti@2.7.0)))(vite@8.4.3(jiti@2.7.0))
       '@tanstack/router-utils': 1.163.0
       '@tanstack/start-server-core': 1.169.46
       exsolve: 1.2.0
@@ -2641,11 +2641,11 @@ snapshots:
       srvx: 1.0.8
       tinyglobby: 0.2.17
       ufo: 1.6.4
-      vitefu: 1.1.4(vite@8.4.2(jiti@2.7.0))
+      vitefu: 1.1.4(vite@8.4.3(jiti@2.7.0))
       xmlbuilder2: 4.0.3
       zod: 4.6.7
     optionalDependencies:
-      vite: 8.4.2(jiti@2.7.0)
+      vite: 8.4.3(jiti@2.7.0)
     transitivePeerDependencies:
       - '@farmfe/core'
       - '@rspack/core'
@@ -2769,14 +2769,14 @@ snapshots:
   '@typescript/typescript-win32-x64@7.0.2':
     optional: true
 
-  '@vitest/mocker@5.1.2(vite@8.4.2(jiti@2.7.0))':
+  '@vitest/mocker@5.1.2(vite@8.4.3(jiti@2.7.0))':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.1.2
       estree-walker: 3.0.3
       magic-string: 1.4.5
     optionalDependencies:
-      vite: 8.4.2(jiti@2.7.0)
+      vite: 8.4.3(jiti@2.7.0)
 
   '@vitest/spy@5.1.2': {}
 
@@ -3084,7 +3084,7 @@ snapshots:
 
   picomatch@4.0.7: {}
 
-  postcss@8.5.34:
+  postcss@8.5.35:
     dependencies:
       nanoid: 3.3.20
       picocolors: 1.1.1
@@ -3230,7 +3230,7 @@ snapshots:
 
   ufo@1.6.4: {}
 
-  unplugin@3.7.0(rolldown@1.4.0)(vite@8.4.2(jiti@2.7.0)):
+  unplugin@3.7.0(rolldown@1.4.0)(vite@8.4.3(jiti@2.7.0)):
     dependencies:
       '@jridgewell/remapping': 2.3.5
       '@rolldown/pluginutils': 1.1.1
@@ -3238,7 +3238,7 @@ snapshots:
       webpack-virtual-modules: 0.6.2
     optionalDependencies:
       rolldown: 1.4.0
-      vite: 8.4.2(jiti@2.7.0)
+      vite: 8.4.3(jiti@2.7.0)
 
   update-browserslist-db@1.4.0(browserslist@4.29.6):
     dependencies:
@@ -3252,7 +3252,7 @@ snapshots:
 
   validate-html-nesting@1.2.4: {}
 
-  vite-plugin-solid@2.11.17(solid-js@1.9.21)(vite@8.4.2(jiti@2.7.0)):
+  vite-plugin-solid@2.11.17(solid-js@1.9.21)(vite@8.4.3(jiti@2.7.0)):
     dependencies:
       '@babel/core': 7.29.17
       '@types/babel__core': 7.20.5
@@ -3260,16 +3260,16 @@ snapshots:
       merge-anything: 5.1.7
       solid-js: 1.9.21
       solid-refresh: 0.6.3(solid-js@1.9.21)
-      vite: 8.4.2(jiti@2.7.0)
-      vitefu: 1.1.4(vite@8.4.2(jiti@2.7.0))
+      vite: 8.4.3(jiti@2.7.0)
+      vitefu: 1.1.4(vite@8.4.3(jiti@2.7.0))
     transitivePeerDependencies:
       - supports-color
 
-  vite@8.4.2(jiti@2.7.0):
+  vite@8.4.3(jiti@2.7.0):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
-      postcss: 8.5.34
+      postcss: 8.5.35
       rolldown: 1.4.0
       tinyglobby: 0.2.17
     optionalDependencies:
@@ -3277,14 +3277,14 @@ snapshots:
       jiti: 2.7.0
       napi-windows-process-start-time: 0.1.0
 
-  vitefu@1.1.4(vite@8.4.2(jiti@2.7.0)):
+  vitefu@1.1.4(vite@8.4.3(jiti@2.7.0)):
     optionalDependencies:
-      vite: 8.4.2(jiti@2.7.0)
+      vite: 8.4.3(jiti@2.7.0)
 
-  vitest@5.1.2(vite@8.4.2(jiti@2.7.0)):
+  vitest@5.1.2(vite@8.4.3(jiti@2.7.0)):
     dependencies:
       '@types/chai': 5.2.3
-      '@vitest/mocker': 5.1.2(vite@8.4.2(jiti@2.7.0))
+      '@vitest/mocker': 5.1.2(vite@8.4.3(jiti@2.7.0))
       chai: 6.3.0
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
@@ -3295,7 +3295,7 @@ snapshots:
       tinybench: 6.2.5
       tinyexec: 1.4.0
       tinyglobby: 0.2.17
-      vite: 8.4.2(jiti@2.7.0)
+      vite: 8.4.3(jiti@2.7.0)
       why-is-node-running: 3.2.1
     transitivePeerDependencies:
       - msw
