@@ -31,7 +31,7 @@
     "@pandacss/dev": "2.7.0",
     "dprint": "0.67.1",
     "eslint-plugin-solid": "0.20.1",
-    "oxlint": "1.97.0",
+    "oxlint": "1.98.0",
     "typescript": "7.0.2",
     "vitest": "5.1.2"
   },
